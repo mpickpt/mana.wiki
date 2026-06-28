@@ -1,5 +1,3 @@
-# MANA User Manual (v1.4.0)
-
 This manual describes **MANA** (**M**PI-**A**gnostic **N**etwork-**A**gnostic
 Checkpointing) — transparent checkpoint-restart for MPI applications,
 implemented as a plugin on top of the
